@@ -1,0 +1,54 @@
+field,unit_or_definition,analysis_role,source
+GEO_ID,source census identifier,context/outcome/identifier,original integrated input and documented original Methods
+tract_geoid,11-digit tract GEOID,context/outcome/identifier,original integrated input and documented original Methods
+State,state abbreviation,context/outcome/identifier,original integrated input and documented original Methods
+COUNTYFIPS,county identifier; zero-pad to 5 digits for display,context/outcome/identifier,original integrated input and documented original Methods
+Life_Expectancy,years; 2010–2015 period life expectancy at birth,context/outcome/identifier,Official CDC outcome
+LE_STD,years; standard error of official life expectancy,context/outcome/identifier,Official CDC outcome
+Latitude,degrees north,context/outcome/identifier,original integrated input and documented original Methods
+Longitude,degrees east (western longitudes negative),context/outcome/identifier,original integrated input and documented original Methods
+Elevation,metres; original EDNA centroid field,context/outcome/identifier,original integrated input and documented original Methods
+Mean_Income,USD; ACS 2011–2015 mean household income,context/outcome/identifier,original integrated input and documented original Methods
+OneRace_BlackorAA_Percent,percent; ACS 2011–2015,context/outcome/identifier,original integrated input and documented original Methods
+Percent_65yrsandOver,percent; ACS 2011–2015,context/outcome/identifier,original integrated input and documented original Methods
+popdensity,stored density field; multiply by 100 for 10000 persons/km2 as in original SI,context/outcome/identifier,original integrated input and documented original Methods
+Male_Percent,percent; ACS 2011–2015; sensitivity only,context/outcome/identifier,original integrated input and documented original Methods
+RuralityCode,USDA2010: 1 urbanized area; 2 urban commuting; 3 rural,context/outcome/identifier,original integrated input and documented original Methods
+pm25wf_mean1115,"LEGACY MISNAMED FIELD: sum of five annual smoke concentrations, not a five-year mean. Raw values preserved; divide by 5 for arithmetic annual mean.",legacy source field; not a correctly scaled mean concentration,original integrated input and documented original Methods
+tmax_40c_2000_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmax_40c_2000_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmax_35c_2000_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmax_35c_2000_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmin_n10c_2000_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmin_n10c_2000_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmin_n5c_2000_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmin_n5c_2000_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+pptmm0_2000_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+pptmm0_2000_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+pptmm50_2000_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+pptmm50_2000_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmax_40c_2005_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmax_40c_2005_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmax_35c_2005_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmax_35c_2005_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmin_n10c_2005_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmin_n10c_2005_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmin_n5c_2005_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmin_n5c_2005_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+pptmm0_2005_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+pptmm0_2005_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+pptmm50_2005_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+pptmm50_2005_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmax_40c_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmax_40c_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmax_35c_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmax_35c_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmin_n10c_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmin_n10c_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+tmin_n5c_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+tmin_n5c_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+pptmm0_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+pptmm0_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+pptmm50_2009,"mean annual qualifying days (10/5-year windows), or annual qualifying days in 2009",historical climate input or coverage,author-provided annual files
+pptmm50_2009_years,number of available annual counts; all constituent years required,historical climate input or coverage,author-provided annual files
+smoke_pm25_2011_2015_mean,micrograms/m3; arithmetic mean of complete annpm25wf_ct2011..2015 annual fields; mean=0.53746749 on N=64161,smoke covariate sensitivity only,data/results/current/advisor_checks/smoke_annual_aggregation_audit.csv; code/er/correct_smoke.py
